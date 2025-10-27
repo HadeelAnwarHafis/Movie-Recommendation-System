@@ -1,7 +1,7 @@
 # Movie Recommendation System
 
 A Flask-based web application that provides movie recommendations using machine learning algorithms. The system uses TMDB dataset to suggest similar movies based on user input.
-
+  
 ## Live Demo
 
 **Try the Demo:** https://codenex.onrender.com/
